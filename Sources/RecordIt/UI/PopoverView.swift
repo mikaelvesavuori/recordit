@@ -28,7 +28,7 @@ struct PopoverView: View {
         .padding(.vertical, 16)
         .frame(width: 340)
         .fixedSize(horizontal: false, vertical: true)
-        .background(Color.white)
+        .background(.background)
         .onAppear {
             state.refreshSources()
         }
